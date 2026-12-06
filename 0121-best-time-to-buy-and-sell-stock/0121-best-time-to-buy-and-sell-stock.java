@@ -1,13 +1,17 @@
 class Solution {
     public int maxProfit(int[] prices) {
-        int minPriceToBuy = prices[0];
-        int maxProfit = 0;
+        int max = Integer.MIN_VALUE;
+        int min = Integer.MAX_VALUE;
 
-        for(int i = 1; i < prices.length; i++) {
-            maxProfit = Math.max(maxProfit, prices[i] - minPriceToBuy);
-            minPriceToBuy = Math.min(minPriceToBuy, prices[i]);
+        for(int price : prices){
+            min = Math.min(min, price);
+            max = Math.max(max, price - min);
         }
 
-        return maxProfit;
+        return max;
     }
 }
+
+// Synced seamlessly with LeetHub Pro
+// Pro features: https://bit.ly/leethubpro | Free version: https://bit.ly/leethubv4
+// Get it here: https://chromewebstore.google.com/detail/bcilpkkbokcopmabingnndookdogmbna
