@@ -1,24 +1,22 @@
 class Solution {
     public List<List<Integer>> threeSum(int[] nums) {
-        // Sort the array
-        Arrays.sort(nums);
-        // Store final result
-        List<List<Integer>> ans = new ArrayList<>();
         int n = nums.length;
 
-        // First loop for first element
-        for (int i = 0; i < n; i++) {
+        Arrays.sort(nums);
+        List<List<Integer>> ans = new ArrayList<>();
+        for(int i = 0; i < n; i++) {
             // Skip duplicates for first element
             if (i > 0 && nums[i] == nums[i - 1]) continue;
-
-            // Two pointers
-            int left = i + 1, right = n - 1;
-
-            // Find pairs for current arr[i]
-            while (left < right) {
+            
+            int left = i + 1;
+            int right = n - 1;
+            while(left < right) {
                 int sum = nums[i] + nums[left] + nums[right];
-
-                if (sum == 0) {
+                if(sum < 0) {
+                    left++;
+                } else if (sum > 0){
+                    right--;
+                } else {
                     ans.add(Arrays.asList(nums[i], nums[left], nums[right]));
                     left++;
                     right--;
@@ -27,11 +25,13 @@ class Solution {
                     while (left < right && nums[left] == nums[left - 1]) left++;
                     // Skip duplicates for right
                     while (left < right && nums[right] == nums[right + 1]) right--;
-               }
-                else if (sum < 0) left++;
-                else right--;
-            }
+                }
+            } 
         }
         return ans;
     }
 }
+
+// Synced seamlessly with LeetHub Pro
+// Pro features: https://bit.ly/leethubpro | Free version: https://bit.ly/leethubv4
+// Get it here: https://chromewebstore.google.com/detail/bcilpkkbokcopmabingnndookdogmbna
