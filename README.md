@@ -556,4 +556,12 @@
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/kamaldkd/leetcode-solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/kamaldkd/leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/kamaldkd/leetcode-solutions/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/kamaldkd/leetcode-solutions/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
