@@ -59,6 +59,7 @@
 | [1552-magnetic-force-between-two-balls](https://github.com/kamaldkd/leetcode-solutions/tree/master/1552-magnetic-force-between-two-balls) |
 | [1631-path-with-minimum-effort](https://github.com/kamaldkd/leetcode-solutions/tree/master/1631-path-with-minimum-effort) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/kamaldkd/leetcode-solutions/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2256-minimum-average-difference](https://github.com/kamaldkd/leetcode-solutions/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/kamaldkd/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/kamaldkd/leetcode-solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/kamaldkd/leetcode-solutions/tree/master/3483-unique-3-digit-even-numbers) |
@@ -536,6 +537,7 @@
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/kamaldkd/leetcode-solutions/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/kamaldkd/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
+| [2256-minimum-average-difference](https://github.com/kamaldkd/leetcode-solutions/tree/master/2256-minimum-average-difference) |
 | [3903-smallest-stable-index-i](https://github.com/kamaldkd/leetcode-solutions/tree/master/3903-smallest-stable-index-i) |
 ## Enumeration
 |  |
